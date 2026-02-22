@@ -1,0 +1,9 @@
+{
+  "name": "liatrio-branding-skill",
+  "version": "1.0.0",
+  "description": "Liatrio official brand guidelines skill for AI coding agents",
+  "keywords": ["claude-code", "cursor", "agent-skills", "skills", "branding", "liatrio"],
+  "license": "MIT",
+  "repository": "https://github.com/liatrio/liatrio-branding-skill",
+  "homepage": "https://liatrio.com/brand"
+}

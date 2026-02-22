@@ -1,0 +1,12 @@
+{
+  "name": "liatrio-branding-skill",
+  "version": "1.0.0",
+  "description": "Liatrio official brand guidelines skill for AI coding agents",
+  "author": {
+    "name": "Liatrio",
+    "url": "https://liatrio.com"
+  },
+  "homepage": "https://liatrio.com/brand",
+  "license": "MIT",
+  "skills": "./skills/"
+}
